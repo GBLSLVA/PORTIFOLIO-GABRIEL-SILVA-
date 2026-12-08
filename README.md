@@ -1,6 +1,6 @@
 # Portfólio — Gabriel Silva
 
-Portfólio pessoal de desenvolvimento de software, construído com **React 19, TypeScript 5 e Vite 7**. A interface segue uma direção visual editorial, com navegação responsiva, animações progressivas e seções de apresentação, projetos e contato.
+Portfólio pessoal de desenvolvimento de software, construído com **React 19, TypeScript 5 e Vite 7**. Inclui navegação responsiva, animações progressivas e seções de apresentação, projetos e contato.
 
 **Produção:** https://portfolio-gabriel-silva.up.railway.app/
 
